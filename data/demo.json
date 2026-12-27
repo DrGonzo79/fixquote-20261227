@@ -1,0 +1,8 @@
+{
+  "project":{"name":"Northstar Bookings","builder":"Lovable + Supabase","lastScan":"Fictional snapshot · Dec 27, 2026","lines":12840},
+  "findings":[
+    {"id":"FQ-101","title":"Authorization policy not verified","category":"Access control","severity":"critical","file":"app/api/projects/[id]/route.ts","evidence":"Demo rule: a data route has no owner check.","fixMinutes":90,"tokenEstimate":18000},
+    {"id":"FQ-116","title":"Public data policy is overly broad","category":"Row-level security","severity":"high","file":"supabase/policies.sql","evidence":"Demo rule: public read applies to every project row.","fixMinutes":55,"tokenEstimate":9500},
+    {"id":"FQ-204","title":"Client bundle may expose a secret","category":"Secrets","severity":"critical","file":"lib/payments.ts","evidence":"Demo rule: a server credential is referenced by client code.","fixMinutes":35,"tokenEstimate":6000}
+  ]
+}
